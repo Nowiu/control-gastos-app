@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>App de Gastos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1> Control de Gastos </h1>
+
+  <h2>Balance: $<span id="balance">0</span></h2>
+ 
+
+  <form id="form">
+    <input type="text" id="descripcion" placeholder="Descripción" required>
+    <br><br>
+    <input type="number" id="monto" placeholder="Monto (+ ingreso, - gasto)" required>
+    <br><br>
+    <button type="submit">Agregar</button>
+
+    <select id="categoria">
+  <option value="comida">🍔 Comida</option>
+  <option value="transporte">🚗 Transporte</option>
+  <option value="ocio">🎮 Ocio</option>
+  <option value="salario">💰 Salario</option>
+</select>
+<br><br>
+    
+  </form>
+  <div class="fondo-texto"></div>
+
+   
+<button id="toggleBtn">📂 Ver transacciones</button>
+
+<div id="cajaTransacciones" class="hidden">
+
+  <select id="filtro">
+  <option value="todas">Todas</option>
+  <option value="ingresos">Ingresos</option>
+  <option value="gastos">Gastos</option>
+</select>
+  <ul id="lista"></ul>
+</div>
+
+<div id="cajaTransacciones" class="hidden">
+  <ul id="lista"></ul>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+body {
+  font-family: Arial;
+  max-width: 500px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+h1 {
+  color: #152929
+}
+
+h2 {
+  color: #152929;
+}
+
+.fondo-texto {
+ position:fixed;
+ top:50px;
+ left:50%;  
+ transform:translateX(-50%, -50%);
+ font-size:48px;
+  color: rgba(226, 89, 89, 0.1);
+
+  z-index: -1;
+  pointer-events: none;
+}
+
+.fondo-texto p {
+  margin: 0;
+}
+
+.fondo-texto p:nth-child(1) {
+  animation: parpadeo 3s infinite;
+}
+
+body{
+  background-color: #d2c4c4;
+}
+
+button {
+  background-color: #085a5a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+  
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("images/patito.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+body {
+  transform: scale(1.2);
+  transform-origin: top center;
+}
+
+#cajaTransacciones {
+  background: white;
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hidden {
+  display: none;
+}
+
+#toggleBtn {
+  margin-top: 15px;
+  padding: 10px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#lista {
+  list-style: none;
+  padding: 0;
+}
+
+#lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: #f4f4f4;
+}
+
+#lista li:hover {
+  transform: scale(1.02);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /
+}
+.delete-btn {
+  flex-shrink: 0; 
+}
+.monto {
+  text-align: left;
+  font-variant-numeric: tabular-nums; 
+}
+
+#lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  padding: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #888;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: rgba(255, 0, 0, 0.08);
+  color: #e60000;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}
+.categoria {
+  font-size: 12px;
+  background: #eee;
+  padding: 3px 8px;
+  border-radius: 10px;
+  width: fit-content;
+  margin-top: 4px;
+}
